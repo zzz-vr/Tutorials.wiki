@@ -19,6 +19,13 @@ This is a tutorial series I'm doing for the benefit of new arrivals who are look
 6. You've seen and learned from the video produced by David Pascucci located here:
 * [David Pascucci's great beginner video](https://youtu.be/R-dd3gqt7xQ?t=137)
 
+### **Notes:** 
+
+* **Upon opening a 4.21.2 Pavlov-VR project for the first time**, it will chug along at 45% for quite some time... This is normal... Let it proceed and close as many applications on your PC as you can... After this necessary first time, loading times will be much faster on future loads.
+
+* **Upon opening a 4.21.2 Pavlov-VR project for the first time**, if you cannot find the Pavlov-VR workshop tools in your project, it is likely because you are launching the product from within the ZIP file. This is a common pitfall. Please extract the zip contents to a unique folder prior to launching the file titled Pavlov.uproject.
+
+
 # Beginners must watch:
 
 
