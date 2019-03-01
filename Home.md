@@ -8,7 +8,8 @@ This is a tutorial series I'm doing for the benefit of new arrivals who are look
 
 2. You create an account on Github.com
 
-3. You connect your Github.com account to your EpicGames https://www.epicgames.com/account/connected
+3. You connect your Github.com account to your EpicGames.com account.
+* [Click here](https://www.epicgames.com/account/connected)
 
 4. When your Github.com account is linked to your EpicGames.com account, you **must** check your email for a link to join Epic Games on github. Follow that link. 
 
