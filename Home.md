@@ -31,4 +31,6 @@ This is a tutorial series I'm doing for the benefit of new arrivals who are look
 
 # Sources
 
+* Over 1500 hours of personal experience learning, developing, and working to produce Pavlov VR specific content with these tools.
+
 * http://wiki.pavlov-vr.com/index.php?title=Getting_Started
