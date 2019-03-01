@@ -29,6 +29,13 @@ This is a tutorial series I'm doing for the benefit of new arrivals who are look
 # Beginners must watch:
 
 ### Getting "Free assets" and "Moving them into your map" [Video](https://www.youtube.com/watch?v=QWmRi6JjTps)
+Three correct methods for getting assets into your map.
+
+* (1) "Add to project" from the Epic Games launcher... "Move" the asset from the Content folder into the UGC folder.
+
+* (2) Open another project (project1) with assets that you wish to migrate from Project1 to Project2, right click on the assets and choose the option to "migrate them", send the migration to the "Content" folder of the recipient Project2.
+
+* (3) Simply "import" an asset into the UGC folder.
 
 # Sources
 
