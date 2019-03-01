@@ -15,6 +15,7 @@ This is a tutorial series I'm doing for the benefit of new arrivals who are look
 5. After accepting the link, you should now be able to visit this page and clone or download the associated Pavlov workshop tools. 
 * [Click here for the Pavlov VR Workshop tools after Joining Epic Games on Github.](https://github.com/davevill/UnrealEngine/tree/PavlovVRWorkshop)
 
-6. You've seen and learned from the video produced by David Pascucci located here: https://youtu.be/R-dd3gqt7xQ?t=137
+6. You've seen and learned from the video produced by David Pascucci located here:
+* [David Pascucci's great beginner video](https://youtu.be/R-dd3gqt7xQ?t=137)
 
 # Beginners must watch:
