@@ -28,6 +28,7 @@ This is a tutorial series I'm doing for the benefit of new arrivals who are look
 
 # Beginners must watch:
 
+### Getting "Free assets" and "Moving them into your map" [Video](https://www.youtube.com/watch?v=QWmRi6JjTps)
 
 # Sources
 
