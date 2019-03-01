@@ -2,8 +2,18 @@
 This is a tutorial series I'm doing for the benefit of new arrivals who are looking to get started with UE4 and bring some of their dreams to life.
 
 ## Please complete the following steps before proceeding
-* You're running Unreal Engine 4.21.2
-* You've the Pavlov VR Workshop toolkit.
-* You've seen and learned from the video produced by David Pascucci located here: https://www.youtube.com/watch?v=R-dd3gqt7xQ
+* You create an EpicGames.com account, download the EpicLauncher, and then install Unreal Engine version 4.21.2.
+
+[Visit Epic Games, download the Epic Launcher, and then install Unreal Engine version 4.21.2](https://www.unrealengine.com/en-US/eulacheck?state=https%3A%2F%2Fwww.unrealengine.com%2Fen-US%2Ffeed%3FsessionInvalidated%3Dtrue&studio=false)
+
+* You create an account on Github.com
+
+* You connect your Github.com account to your EpicGames https://www.epicgames.com/account/connected
+
+* When your Github.com account is linked to your EpicGames.com account, you **must** check your email for a link to join Epic Games on github. Follow that link. 
+
+* After accepting the link, you should now be able to visit this page and clone or download the associated Pavlov workshop tools. [Click here for the Pavlov VR Workshop tools after Joining Epic Games on Github.](https://github.com/davevill/UnrealEngine/tree/PavlovVRWorkshop)
+
+* You've seen and learned from the video produced by David Pascucci located here: https://youtu.be/R-dd3gqt7xQ?t=137
 
 # Beginners must watch:
