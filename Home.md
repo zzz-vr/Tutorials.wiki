@@ -20,3 +20,8 @@ This is a tutorial series I'm doing for the benefit of new arrivals who are look
 * [David Pascucci's great beginner video](https://youtu.be/R-dd3gqt7xQ?t=137)
 
 # Beginners must watch:
+
+
+# Sources
+
+* http://wiki.pavlov-vr.com/index.php?title=Getting_Started
