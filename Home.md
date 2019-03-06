@@ -37,6 +37,14 @@ Three correct methods for getting assets into your map.
 
 * (3) Simply "import" an asset into the UGC folder.
 
+### Making a static mesh asset out of Brush / BSP geometry [Video](https://www.youtube.com/watch?v=K0-d5m3dtrI)
+
+* (1) How to use Brush BSP geometry editing to create complex shapes that match your design goals.
+
+* (2) How to fix and align textures on a Brush BSP geometry
+
+* (3) How to convert Brush BSP geometry to a static mesh that performs better in VR.
+
 # Other videos and guides:
 
 ### Avoid harassment on discord with modified CSS [Video](https://www.youtube.com/watch?v=Uu6M_s-mh_Y)
