@@ -49,7 +49,7 @@ Three correct methods for getting assets into your map.
 
 ### Avoid harassment on discord with modified CSS [Video](https://www.youtube.com/watch?v=Uu6M_s-mh_Y)
 
-* Tired of being trolled, stalked, and harassed by discord's mentally ill population? Here is my method of dealing with Discord's lack of a proper block feature. This has helped me avoid trolls who stalk and harass me that I've had to block. Some problems simply can't be solved with software though, trolls like the ones I've encountered should be in some sort of therapy.
+* Tired of being trolled, stalked, and harassed by discord's mentally ill population? Have a set of moderators that simply won't ban the perpetrators because they provide some value to the community in other ways? Here is a great solution for you. This solution has helped me avoid mentally ill trolls who stalk and harass me. Blocking people in Discord is seemingly ineffective because Discord's interface highlights the blocked user's messages rather than hides them.
 
 **PATCHED DISCORD:** 
 
