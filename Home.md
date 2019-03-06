@@ -49,7 +49,7 @@ Three correct methods for getting assets into your map.
 
 ### Avoid harassment on discord with modified CSS [Video](https://www.youtube.com/watch?v=Uu6M_s-mh_Y)
 
-* Tired of being trolled, stalked, and harassed by discord's mentally ill population? Here is my method of dealing with Discord's lack of a proper block feature. This has helped me avoid trolls who stalk and harass me that I've had to simply block.
+* Tired of being trolled, stalked, and harassed by discord's mentally ill population? Here is my method of dealing with Discord's lack of a proper block feature. This has helped me avoid trolls who stalk and harass me that I've had to block.
 
 **PATCHED DISCORD:** 
 
