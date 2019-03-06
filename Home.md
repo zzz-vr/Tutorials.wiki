@@ -37,6 +37,21 @@ Three correct methods for getting assets into your map.
 
 * (3) Simply "import" an asset into the UGC folder.
 
+# Other videos and guides:
+
+### Avoid harassment on discord with modified CSS [Video](https://www.youtube.com/watch?v=Uu6M_s-mh_Y)
+
+**PATCHED DISCORD:** 
+https://github.com/rauenzi/BetterDiscordApp/releases/download/0.3.1/BandagedBD_Windows.exe
+
+
+**CUSTOM CSS:** 
+.messageGroupBlocked-3wrQQX , .messageGroupBlockedBtn-1PBBh- 
+{
+ display:none 
+}
+
+
 # Sources
 
 * Over 1500 hours of personal experience learning, developing, and working to produce Pavlov VR specific content with these tools.
