@@ -46,10 +46,10 @@ https://github.com/rauenzi/BetterDiscordApp/releases/download/0.3.1/BandagedBD_W
 
 
 **CUSTOM CSS:** 
-.messageGroupBlocked-3wrQQX , .messageGroupBlockedBtn-1PBBh- 
-{
- display:none 
-}
+`.messageGroupBlocked-3wrQQX , .messageGroupBlockedBtn-1PBBh- `
+`{`
+ `display:none `
+`}`
 
 
 # Sources
