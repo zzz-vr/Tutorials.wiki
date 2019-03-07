@@ -45,6 +45,12 @@ Three correct methods for getting assets into your map.
 
 * (3) How to convert Brush BSP geometry to a static mesh that performs better in VR.
 
+### Fixing a static mesh asset that renders all black after hitting build [Video](https://www.youtube.com/watch?v=gSNOBGcfU4k)
+
+* (1) Lightmaps explained in under 4 minutes. (Simplified)
+
+* (2) Solution demonstrated in under 4 minutes. (Simplified)
+
 # Other videos and guides:
 
 ### Avoid harassment on discord with modified CSS [Video](https://www.youtube.com/watch?v=Uu6M_s-mh_Y)
