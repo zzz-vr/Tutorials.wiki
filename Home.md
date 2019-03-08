@@ -54,6 +54,16 @@ Three correct methods for getting assets into your map.
 
 * (2) Solution demonstrated in under 4 minutes. (Simplified)
 
+### Combine identical static meshes into one, combine material references into one, and reduce your draw calls [Video](https://www.youtube.com/watch?v=It8guk2SVa4)
+
+* (1) Lightmaps explained in under 10 minutes. (Simplified)
+
+* (2) Exporting a mesh from UE4 into Blender explained in under 10 minutes. (Simplified)
+
+* (3) Combining meshes into a single mesh in UE4.
+
+* (4) Combining material references from many to one to reduce draw calls.
+
 # Other videos and guides:
 
 ### Avoid harassment on discord with modified CSS [Video](https://www.youtube.com/watch?v=Uu6M_s-mh_Y)
