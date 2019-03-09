@@ -66,6 +66,13 @@ Three correct methods for getting assets into your map.
 
 # Other videos and guides:
 
+### Change your Pavlov-VR controller bindings from the Windows Desktop [Link](http://127.0.0.1:8998/dashboard/controllerbinding.html)
+
+* Step 1. open SteamVR
+
+* Step 2. be on the desktop and navigate your browser to [link](http://127.0.0.1:8998/dashboard/controllerbinding.html)
+
+
 ### Avoid harassment on discord with modified CSS [Video](https://www.youtube.com/watch?v=Uu6M_s-mh_Y)
 
 * Tired of being trolled, stalked, and harassed by discord people? Have a set of moderators that simply won't ban the perpetrators because they provide some value to the community in other ways? Here is a great solution for you. This solution has helped me avoid such perfectly respectful folks who stalk and harass me. Blocking people in Discord is seemingly ineffective because Discord's interface highlights the blocked user's messages rather than hides them.
