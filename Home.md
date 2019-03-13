@@ -64,6 +64,14 @@ Three correct methods for getting assets into your map.
 
 * (4) Combining material references from many to one to reduce draw calls.
 
+# Mod videos and guides:
+
+* Mark Dey's 1v1 Mod guide: [Video](https://youtu.be/gGtaLXjIMIw)
+
+* Mark Dey's build your own mod guide: [Video](https://www.youtube.com/watch?v=XrzPtPZ-U0Q)
+
+
+
 # Other videos and guides:
 
 ### Change your Pavlov-VR controller bindings from the Windows Desktop [Link](http://127.0.0.1:8998/dashboard/controllerbinding.html)
